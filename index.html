@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoda Ahmed | Portfolio</title>
+  <link rel="icon" href="./bluesky.svg">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md fixed-top px-4 px-md-5">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">My Portfolio</a>
+    <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+      <ul class="navbar-nav align-items-md-center gap-md-3 mb-2 mb-md-0 me-4">
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span class="material-symbols-outlined theme-toggle" id="themeIcon" onclick="toggleTheme()">dark_mode</span>
+        <a href="./front-end-reactCV.pdf" target="_blank">
+            <button class="btn btn-primary-cosmic px-4 py-2">Resume</button>
+</a>
+      </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero-section" id="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="stardust"></div>
+  <div class="container text-center position-relative z-1">
+    <span class="label-sm d-block mb-3">Building Modern Web Interfaces</span>
+    <h1 class="hero-title mb-2">Hoda Ahmed </h1>
+    <p class="hero-subtitle mb-4 d-flex align-items-center justify-content-center gap-2 flex-wrap">
+      <span class="typing-container text-primary-cosmic">Front-End Developer</span>
+      <span class="text-muted">|</span>
+      <span class="text-secondary-cosmic fw-medium">React Specialist</span>
+    </p>
+    <p class="text-muted mx-auto my-5" style="max-width:600px;font-size:1.1rem;line-height:1.4;">
+I build fast, responsive, and user-friendly web applications using modern technologies like React. Passionate about creating clean UI, smooth user experiences, and scalable front-end architecture.    </p>
+    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center align-items-center">
+      <a href="#work" class="btn btn-energy btn-primary-cosmic px-5 py-3 rounded-3 d-flex align-items-center gap-2">
+        View Projects <span class="material-symbols-outlined" style="font-size:20px;">rocket_launch</span>
+      </a>
+      <a href="#contact" class="btn btn-energy btn-outline-cosmic px-5 py-3 rounded-3">
+        Initiate Contact
+      </a>
+    </div>
+  </div>
+  <div class="position-absolute bottom-4 start-50 translate-middle-x bounce">
+    <span class="material-symbols-outlined text-primary-cosmic" style="font-size:32px;">expand_more</span>
+  </div>
+</section>
+<!-- About -->
+<section class="py-5 container" id="about" style="padding-top:6rem!important;padding-bottom:6rem!important;">
+  <div class="row g-4">
+    <div class="col-md-8">
+      <div class="glass-panel rounded-4 p-5 h-100 d-flex flex-column justify-content-between">
+        <div>
+          <h2 class="section-title mb-4 text-primary-cosmic">About Me</h2>
+          <p class="text-muted" style="font-size:1.1rem;line-height:1.6;">Front-end developer specializing in building responsive and user-friendly web applications using React. I focus on writing clean, maintainable code and creating smooth user experiences that bridge design and functionality.</p>
+        </div>
+        <div class="d-flex align-items-center gap-4 mt-4">
+      <a href="./front-end-reactCV.pdf" download class="btn btn-secondary-cosmic px-4 py-2 rounded-3 d-flex align-items-center gap-2 btn-energy">
+  <span class="material-symbols-outlined" style="font-size:18px;">download</span> 
+  Download CV</a>
+          <div class="d-flex gap-3">
+            <span class="material-symbols-outlined text-muted" title="Certified Specialist" style="font-size:22px;">verified_user</span>
+            <span class="material-symbols-outlined text-muted" title="Global Impact" style="font-size:22px;">language</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="profile-img-wrap h-100" style="min-height:300px;">
+        <img src="./WhatsApp Image 2026-04-27 at 6.54.51 PM.jpeg" alt="hoda ahmed"/>
+        <div class="overlay"></div>
+        <div class="img-caption">
+          <p class="fw-semibold mb-0" style="font-size:1.1rem;">Hoda Ahmed</p>
+          <p class="text-primary-cosmic fw-medium" style="font-size:0.85rem;margin:0;">Front-End Developer</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills-->
+<section class="py-5 bg-surface-container-low" id="skills" style="padding-top:6rem!important;padding-bottom:6rem!important;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Core Engine</h2>
+      <p class="text-muted mx-auto" style="max-width:440px;">Propelling interfaces with the most advanced technologies in the quadrant.</p>
+    </div>
+    <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-6">
+      <!--//////////////////////-->
+      <div class="col">
+        <div class="glass-panel glow-border skill-card rounded-4 text-center d-flex flex-column align-items-center h-100">
+          <span class="material-symbols-outlined text-primary-cosmic mb-3" style="font-size:40px;">html</span>
+          <p class="label-sm mb-3">HTML5</p>
+          <div class="skill-bar w-100"><div class="skill-bar-fill" style="width:95%"></div></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="glass-panel glow-border skill-card rounded-4 text-center d-flex flex-column align-items-center h-100">
+          <span class="material-symbols-outlined text-primary-cosmic mb-3" style="font-size:40px;">css</span>
+          <p class="label-sm mb-3">CSS3 / BS</p>
+          <div class="skill-bar w-100"><div class="skill-bar-fill" style="width:90%"></div></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="glass-panel glow-border skill-card rounded-4 text-center d-flex flex-column align-items-center h-100">
+          <span class="material-symbols-outlined text-primary-cosmic mb-3" style="font-size:40px;">javascript</span>
+          <p class="label-sm mb-3">JavaScript</p>
+          <div class="skill-bar w-100"><div class="skill-bar-fill" style="width:88%"></div></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="glass-panel glow-border skill-card rounded-4 text-center d-flex flex-column align-items-center h-100">
+          <span class="material-symbols-outlined text-primary-cosmic mb-3" style="font-size:40px;">deployed_code</span>
+          <p class="label-sm mb-3">React</p>
+          <div class="skill-bar w-100"><div class="skill-bar-fill" style="width:80%"></div></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="glass-panel glow-border skill-card rounded-4 text-center d-flex flex-column align-items-center h-100">
+          <span class="material-symbols-outlined text-primary-cosmic mb-3" style="font-size:40px;">hub</span>
+          <p class="label-sm mb-3">Git / Git-Hub</p>
+          <div class="skill-bar w-100"><div class="skill-bar-fill" style="width:85%"></div></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="glass-panel glow-border skill-card rounded-4 text-center d-flex flex-column align-items-center h-100">
+          <span class="material-symbols-outlined text-primary-cosmic mb-3" style="font-size:40px;">devices</span>
+          <p class="label-sm mb-3">Responsive</p>
+          <div class="skill-bar w-100"><div class="skill-bar-fill" style="width:98%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section class="py-5 container" id="work" style="padding-top:6rem!important;padding-bottom:6rem!important;">
+  <h2 class="section-title mb-5 d-flex align-items-center gap-3">
+    <span class="section-num">01.</span> Expedition Logs
+  </h2>
+  <div class="row g-4">
+    <!-- Project 1 -->
+<div class="col-lg-4">
+  <div class="glass-panel glow-border project-card h-100">
+    <div class="project-img-wrap">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&h=600&fit=crop" alt="Movie App"/>
+      <div class="project-overlay">
+        <a href="https://movie-app-three-weld-29.vercel.app/" target="_blank" class="icon-btn text-decoration-none"><span class="material-symbols-outlined" style="font-size:20px;">link</span></a>
+        <a href="https://github.com/hodaaahmed138-debug/Movie-App.git" target="_blank" class="icon-btn text-decoration-none"><span class="material-symbols-outlined" style="font-size:20px;">code</span></a>
+      </div>
+    </div>
+    <div class="p-4">
+      <div class="d-flex gap-2 mb-3">
+        <span class="tag">React</span>
+        <span class="tag">Bootstrap</span>
+      </div>
+      <h3 class="fw-semibold mb-2" style="font-size:1.2rem;font-family:'Space Grotesk',sans-serif;">Movie App</h3>
+      <p class="text-muted" style="font-size:0.875rem;">A movie browsing web application with real-time search and watchlist functionality.</p>
+    </div>
+  </div>
+</div>
+    <!-- Project 2 -->
+<div class="col-lg-4">
+  <div class="glass-panel glow-border project-card h-100">
+    <div class="project-img-wrap">
+      <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=800&h=600&fit=crop" alt="Flags"/>
+      <div class="project-overlay">
+        <a href="https://flags-mu-pink.vercel.app/" target="_blank" class="icon-btn text-decoration-none"><span class="material-symbols-outlined" style="font-size:20px;">link</span></a>
+        <a href="https://github.com/hodaaahmed138-debug/react-44.git" target="_blank" class="icon-btn text-decoration-none"><span class="material-symbols-outlined" style="font-size:20px;">code</span></a>
+      </div>
+    </div>
+    <div class="p-4">
+      <div class="d-flex gap-2 mb-3">
+        <span class="tag">React</span>
+        <span class="tag">Bootstrap</span>
+      </div>
+      <h3 class="fw-semibold mb-2" style="font-size:1.2rem;font-family:'Space Grotesk',sans-serif;">Flags</h3>
+      <p class="text-muted" style="font-size:0.875rem;">A world flags explorer application with search and filter functionality.</p>
+    </div>
+  </div>
+</div>
+    <!-- Project 3 -->
+    <div class="col-lg-4">
+      <div class="glass-panel glow-border project-card h-100">
+        <div class="project-img-wrap">
+          <img src="./image.png" alt="UI Design"/>
+          <div class="project-overlay">
+        <a href="https://hodaaahmed138-debug.github.io/nexcent/" target="_blank" class="icon-btn text-decoration-none"><span class="material-symbols-outlined" style="font-size:20px;">link</span></a>
+        <a href="https://github.com/hodaaahmed138-debug/nexcent.git" target="_blank" class="icon-btn text-decoration-none"><span class="material-symbols-outlined" style="font-size:20px;">code</span></a>
+          </div>
+        </div>
+        <div class="p-4">
+          <div class="d-flex gap-2 mb-3">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <h3 class="fw-semibold mb-2" style="font-size:1.2rem;font-family:'Space Grotesk',sans-serif;">Nexcent Landing Page</h3>
+          <p class="text-muted" style="font-size:0.875rem;">A modern responsive landing page featuring authentication pages,
+        interactive navigation, smooth animations, mobile-first design,
+        and clean UI implementation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="py-5 bg-surface-container" id="services" style="padding-top:6rem!important;padding-bottom:6rem!important;">
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-end mb-5 gap-4">
+      <div style="max-width:480px;">
+        <h2 class="section-title text-primary-cosmic mb-3">What I Do</h2>
+        <p class="text-muted mb-0">I create fast, responsive, and user-friendly web experiences.</p>
+      </div>
+      <div class="label-sm text-secondary-cosmic">AVAILABILITY: 100% OPERATIONAL</div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="glass-panel glow-border p-5 rounded-4 service-card h-100">
+          <div class="service-icon-wrap icon-primary">
+            <span class="material-symbols-outlined">brush</span>
+          </div>
+          <h3 class="fw-semibold mb-3" style="font-family:'Space Grotesk',sans-serif;font-size:1.2rem;">Web Design</h3>
+          <p class="text-muted mb-0" style="line-height:1.7;">Clean and modern UI design focused on usability, accessibility, and responsive layouts.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-panel glow-border p-5 rounded-4 service-card h-100">
+          <div class="service-icon-wrap icon-secondary">
+            <span class="material-symbols-outlined">dynamic_form</span>
+          </div>
+          <h3 class="fw-semibold mb-3" style="font-family:'Space Grotesk',sans-serif;font-size:1.2rem;">React Development</h3>
+          <p class="text-muted mb-0" style="line-height:1.7;">Building scalable and maintainable React applications using modern best practices.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-panel glow-border p-5 rounded-4 service-card h-100">
+          <div class="service-icon-wrap icon-tertiary">
+            <span class="material-symbols-outlined">speed</span>
+          </div>
+          <h3 class="fw-semibold mb-3" style="font-family:'Space Grotesk',sans-serif;font-size:1.2rem;">Performance Optimization</h3>
+          <p class="text-muted mb-0" style="line-height:1.7;">Optimizing performance by improving load speed and overall user experience.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact-->
+<section class="py-5 container" id="contact" style="padding-top:6rem!important;padding-bottom:6rem!important;">
+  <div class="glass-panel contact-section p-5 p-lg-5">
+    <div class="contact-glow"></div>
+    <div class="row g-5 position-relative">
+      <!-- /////////////////////////////////////////// -->
+      <div class="col-lg-6">
+        <h2 class="section-title mb-3">Contact</h2>
+        <p class="text-muted mb-5" style="font-size:1.1rem;line-height:1.6;">Building responsive and interactive web experiences with React. Whether you need a landing page, a dashboard, or a UI component — I'm ready to contribute and grow with your team.</p>
+        <div class="d-flex flex-column gap-4 mb-5">
+          <div class="d-flex align-items-center gap-4">
+            <div class="contact-icon-wrap">
+              <span class="material-symbols-outlined text-primary-cosmic">alternate_email</span>
+            </div>
+            <div>
+              <p class="contact-label mb-1">EMAIL</p>
+              <p class="fw-semibold mb-0">hodaaahmed138@gmail.com</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-4">
+            <div class="contact-icon-wrap">
+              <span class="material-symbols-outlined text-primary-cosmic">location_on</span>
+            </div>
+            <div>
+              <p class="contact-label mb-1">LOCATION</p>
+              <p class="fw-semibold mb-0">Open to Remote / Freelance</p>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex gap-3">
+          <a href="#" class="social-icon-btn glass-panel"><span class="material-symbols-outlined">rocket</span></a>
+          <a href="#" class="social-icon-btn glass-panel"><span class="material-symbols-outlined">share</span></a>
+          <a href="#" class="social-icon-btn glass-panel"><span class="material-symbols-outlined">groups</span></a>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="col-lg-6">
+    <form class="d-flex flex-column gap-4" action="https://formspree.io/f/mdayroqq" method="POST">
+  <div>
+    <label class="contact-label d-block mb-2 ms-1">NAME</label>
+    <input type="text" name="name" class="form-control form-control-cosmic" placeholder="Your Name" required/>
+  </div>
+  <div>
+    <label class="contact-label d-block mb-2 ms-1">EMAIL</label>
+    <input type="email" name="email" class="form-control form-control-cosmic" placeholder="Email Address" required/>
+  </div>
+  <div>
+    <label class="contact-label d-block mb-2 ms-1">MESSAGE</label>
+    <textarea name="message" class="form-control form-control-cosmic" rows="4" placeholder="Message Details..." required></textarea>
+  </div>
+  <button type="submit" class="btn btn-primary-cosmic btn-energy py-3 rounded-3 d-flex align-items-center justify-content-center gap-3 fw-bold text-uppercase" style="letter-spacing:0.15em;">
+    GET IN TOUCH <span class="material-symbols-outlined">send</span>
+  </button>
+</form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="border-top py-4" style="background:var(--surface-container-low);">
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+      <div class="fw-bold text-primary-cosmic" style="font-family:'Space Grotesk',sans-serif;font-size:1.1rem;">My Portfolio</div>
+      <div class="d-flex gap-4">
+        <a href="https://github.com/hodaaahmed138-debug" class="footer-link">Github</a>
+        <a href="https://linkedin.com/in/hodaa-ahmed-4432b1375" class="footer-link">Linkedin</a>
+        <a href="mailto:hodaaahmed138@gmail.com" class="footer-link">Email</a>     </div>
+      <div class="footer-link opacity-50" style="font-size:12px;"> @2026 Learning never stops </div>
+    </div>
+  </div>
+</footer>
+<script>
+  const toggleTheme = () => {
+    const isDark = document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    document.getElementById('themeIcon').textContent = isDark ? 'light_mode' : 'dark_mode';
+  };
+
+  const saved = localStorage.getItem('theme');
+  const isDark = saved === 'dark' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches);
+
+  if (isDark) document.documentElement.classList.add('dark');
+  document.getElementById('themeIcon').textContent = isDark ? 'light_mode' : 'dark_mode';
+</script>
+
+</body>
+</html>
